@@ -2,6 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RWGJ4ZSE2B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-RWGJ4ZSE2B');
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- Primary SEO -->
@@ -20,6 +28,9 @@
 <meta property="og:title" content="ClaimFlow — Dental Billing Automation | Claims on Autopilot">
 <meta property="og:description" content="Automate dental billing end-to-end. From X-ray selection to clearinghouse submission — save 45+ min per biller per day with a 96% claim success rate.">
 <meta property="og:image" content="https://claimflowpros.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ClaimFlow: dental billing, automated end to end">
 <meta property="og:site_name" content="ClaimFlow">
 <meta property="og:locale" content="en_US">
 
@@ -56,12 +67,7 @@
   "@type": "Organization",
   "name": "ClaimFlow",
   "url": "https://claimflowpros.com",
-  "description": "Automated dental billing and claims submission platform.",
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "email": "hello@claimflow.com",
-    "contactType": "sales"
-  }
+  "description": "Automated dental billing and claims submission platform."
 }
 </script>
 <script type="application/ld+json">
@@ -1108,6 +1114,10 @@
   }
 
   /* ──────────────────── RESPONSIVE ──────────────────── */
+  @media (max-width: 700px) {
+    .nav-links a:not(.nav-cta) { display: none; }
+    .nav-cta { white-space: nowrap; }
+  }
   @media (max-width: 900px) {
     nav { padding: 16px 24px; }
     nav.scrolled { padding: 12px 24px; }
@@ -1144,7 +1154,7 @@
     <a onclick="document.getElementById('problem').scrollIntoView({behavior:'smooth'})">Problem</a>
     <a onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'})">How It Works</a>
     <a onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">Features</a>
-    <a onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" class="nav-cta">Request a demo</a>
+    <a onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" class="nav-cta" data-demo="nav">Request a demo</a>
   </div>
 </nav>
 
@@ -1163,7 +1173,7 @@
   <p class="hero-sub">ClaimFlow reads your unsent claims, selects the right X-rays, writes the narrative, and submits — while you focus on patients.</p>
 
   <div class="hero-ctas">
-    <a class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+    <a class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-demo="hero">
       Book a demo →
     </a>
     <a class="btn-ghost" onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'})">
@@ -1415,7 +1425,7 @@
       <h2 class="mid-cta-h">See ClaimFlow run on your actual claims</h2>
       <p class="mid-cta-sub">Book a 20-minute demo. We'll walk through a live batch with your practice data.</p>
     </div>
-    <a class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+    <a class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-demo="mid_page">
       Request a demo →
     </a>
   </div>
@@ -1618,7 +1628,7 @@
     </div>
     ClaimFlow
   </a>
-  <p>© 2026 ClaimFlow. All rights reserved.</p>
+  <p>© 2026 ClaimFlow. All rights reserved. This site uses Google Analytics cookies to measure visits.</p>
 </footer>
 
 <script>
@@ -1639,6 +1649,14 @@
   }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
 
   document.querySelectorAll('.reveal').forEach(function(el) { io.observe(el); });
+
+  // Analytics: never send anything typed into the form
+  function track(name, params) {
+    if (typeof gtag === 'function') gtag('event', name, params || {});
+  }
+  document.querySelectorAll('[data-demo]').forEach(function(el) {
+    el.addEventListener('click', function() { track('demo_click', { link_location: el.getAttribute('data-demo') }); });
+  });
 
   // Form
   function handleSubmit() {
@@ -1690,10 +1708,11 @@
         feedback.style.color = '#2dd4a0';
         feedback.textContent = "Thanks, " + firstName + "! We'll be in touch within 24 hours.";
         btn.textContent = 'Message Sent ✓';
+        track('generate_lead', { form_name: 'demo_request' });
       } else {
         feedback.style.background = 'rgba(255,107,91,0.12)';
         feedback.style.color = '#ff6b5b';
-        feedback.textContent = 'Something went wrong. Please try again or email us directly.';
+        feedback.textContent = 'Something went wrong. Please try again in a few minutes.';
         btn.disabled = false;
         btn.textContent = 'Send Message →';
       }
@@ -1703,7 +1722,7 @@
       feedback.style.color = '#ff6b5b';
       feedback.style.borderRadius = '8px';
       feedback.style.padding = '12px';
-      feedback.textContent = 'Something went wrong. Please email hello@claimflow.com directly.';
+      feedback.textContent = 'Something went wrong. Please check your connection and try again.';
       btn.disabled = false;
       btn.textContent = 'Send Message →';
     });
