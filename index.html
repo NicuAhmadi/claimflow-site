@@ -13,8 +13,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- Primary SEO -->
-<title>ClaimFlow — Dental Billing Automation | Claims on Autopilot</title>
-<meta name="description" content="ClaimFlow automates dental billing end-to-end — from X-ray selection and clinical narratives to clearinghouse submission. Save 45+ minutes per biller per day. Built for Eaglesoft & Vyne workflows.">
+<title>Dental Claims Automation for Eaglesoft &amp; Vyne | ClaimFlow</title>
+<meta name="description" content="ClaimFlow is dental claims software that picks the X-rays, writes the narrative and submits each claim through your existing Eaglesoft and Vyne setup.">
 <meta name="keywords" content="dental billing automation, dental claims software, dental billing software, automated claims submission, dental practice management, Eaglesoft integration, Vyne Dental, dental billing solution, dental office automation, dental RCM">
 <meta name="author" content="ClaimFlow">
 <meta name="robots" content="index, follow">
@@ -25,8 +25,8 @@
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://claimflowpros.com/">
-<meta property="og:title" content="ClaimFlow — Dental Billing Automation | Claims on Autopilot">
-<meta property="og:description" content="Automate dental billing end-to-end. From X-ray selection to clearinghouse submission — save 45+ min per biller per day with a 96% claim success rate.">
+<meta property="og:title" content="Dental Claims Automation for Eaglesoft &amp; Vyne | ClaimFlow">
+<meta property="og:description" content="ClaimFlow is dental claims software that picks the X-rays, writes the narrative and submits each claim through your existing Eaglesoft and Vyne setup.">
 <meta property="og:image" content="https://claimflowpros.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -36,8 +36,8 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ClaimFlow — Dental Billing Automation">
-<meta name="twitter:description" content="Automate dental billing end-to-end. From X-ray selection to clearinghouse submission — save 45+ min per biller per day.">
+<meta name="twitter:title" content="Dental Claims Automation for Eaglesoft &amp; Vyne | ClaimFlow">
+<meta name="twitter:description" content="ClaimFlow is dental claims software that picks the X-rays, writes the narrative and submits each claim through your existing Eaglesoft and Vyne setup.">
 <meta name="twitter:image" content="https://claimflowpros.com/og-image.png">
 
 <!-- Structured Data (JSON-LD) -->
@@ -77,26 +77,42 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How much time does ClaimFlow save dental practices?",
+      "name": "What does ClaimFlow do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ClaimFlow saves approximately 45 minutes per biller per day on manual claim prep, totaling over $18,000 in staff time annually for a 2-provider practice."
+        "text": "It reads the unsent claims in your clearinghouse queue, matches each patient, selects the X-rays, writes the narrative and submits the claim. You get a report after every run."
       }
     },
     {
       "@type": "Question",
-      "name": "What insurance carriers does ClaimFlow work with?",
+      "name": "Does ClaimFlow require new practice management software?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ClaimFlow works with Delta Dental, MetLife, Cigna, Aetna, Guardian, United Healthcare, Denti-Cal, Humana, Principal, and Sun Life."
+        "text": "No. ClaimFlow works with your existing practice management setup, with no data migration. It was built around Eaglesoft and Vyne workflows."
       }
     },
     {
       "@type": "Question",
-      "name": "Does ClaimFlow require migrating to new practice management software?",
+      "name": "Which insurance carriers does ClaimFlow work with?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. ClaimFlow works with your existing practice management setup — no migration required. It integrates directly with Eaglesoft and Vyne workflows."
+        "text": "ClaimFlow works with Delta Dental, MetLife, Cigna, Aetna, Guardian, United Healthcare, Denti-Cal, Humana, Principal and Sun Life through your existing clearinghouse connection."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much time does ClaimFlow save?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Manual claim prep takes about 45 minutes per biller per day at a single-provider office. ClaimFlow automates that work: the images, the narratives and the portal steps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to claims that fail?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ClaimFlow picks up claims marked Failed as well as Ready, retries failed image exports, and lists any claims that need review in the run report."
       }
     }
   ]
@@ -1079,6 +1095,22 @@
   .footer-logo .logo-mark { width: 26px; height: 26px; border-radius: 7px; }
   .footer-logo .logo-mark svg { width: 14px; height: 14px; }
 
+  /* ──────────────────── FAQ + GUIDES ──────────────────── */
+  .faq, .guides { border-top: 1px solid var(--border); }
+  .faq > *, .guides > * { max-width: 900px; margin-left: auto; margin-right: auto; }
+  .faq { background: var(--bg2); }
+  .faq-list { margin-top: 36px; }
+  .faq details { border-top: 1px solid var(--border); }
+  .faq details:last-child { border-bottom: 1px solid var(--border); }
+  .faq summary { cursor: pointer; padding: 20px 0; font-weight: 600; font-size: 1.02rem; }
+  .faq summary::marker { color: var(--green); }
+  .faq details p { color: var(--text-2); line-height: 1.7; padding: 0 0 22px; max-width: 700px; }
+  .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 36px; }
+  .guide-link { display: block; padding: 22px; background: var(--bg2); border: 1px solid var(--border); border-radius: 14px; text-decoration: none; transition: border-color 0.2s; }
+  .guide-link:hover, .guide-link:focus-visible { border-color: var(--green); }
+  .guide-link strong { display: block; color: var(--text); font-weight: 600; margin-bottom: 6px; }
+  .guide-link span { color: var(--text-2); font-size: 0.92rem; line-height: 1.55; }
+
   /* ──────────────────── MID CTA ──────────────────── */
   .mid-cta {
     padding: 64px 48px;
@@ -1142,7 +1174,7 @@
 
 <!-- NAV -->
 <nav id="navbar">
-  <a class="nav-logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <a class="nav-logo" href="/">
     <div class="logo-mark">
       <svg fill="none" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg">
         <path d="M3 9h12M9 3l6 6-6 6" stroke="#0a0a0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -1151,10 +1183,11 @@
     <span class="logo-name">ClaimFlow</span>
   </a>
   <div class="nav-links">
-    <a onclick="document.getElementById('problem').scrollIntoView({behavior:'smooth'})">Problem</a>
-    <a onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'})">How It Works</a>
-    <a onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">Features</a>
-    <a onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" class="nav-cta" data-demo="nav">Request a demo</a>
+    <a href="#problem">Problem</a>
+    <a href="#how">How It Works</a>
+    <a href="#features">Features</a>
+    <a href="#guides">Guides</a>
+    <a href="#contact" class="nav-cta" data-demo="nav">Request a demo</a>
   </div>
 </nav>
 
@@ -1168,15 +1201,15 @@
     Built for your practice management &amp; clearinghouse
   </div>
 
-  <h1>Dental billing,<br><em>automated</em> end to end</h1>
+  <h1>Dental claims software that <em>does the busywork</em></h1>
 
   <p class="hero-sub">ClaimFlow reads your unsent claims, selects the right X-rays, writes the narrative, and submits — while you focus on patients.</p>
 
   <div class="hero-ctas">
-    <a class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-demo="hero">
+    <a class="btn-primary" href="#contact" data-demo="hero">
       Book a demo →
     </a>
-    <a class="btn-ghost" onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'})">
+    <a class="btn-ghost" href="#how">
       See how it works
     </a>
   </div>
@@ -1425,7 +1458,7 @@
       <h2 class="mid-cta-h">See ClaimFlow run on your actual claims</h2>
       <p class="mid-cta-sub">Book a 20-minute demo. We'll walk through a live batch with your practice data.</p>
     </div>
-    <a class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" data-demo="mid_page">
+    <a class="btn-primary" href="#contact" data-demo="mid_page">
       Request a demo →
     </a>
   </div>
@@ -1482,7 +1515,7 @@
           <span class="d-dot"></span>
           <span class="d-dot"></span>
           <span class="d-dot"></span>
-          <span class="dash-title-bar">ClaimFlow — Run Report · Today</span>
+          <span class="dash-title-bar">ClaimFlow — Run Report · Sample data</span>
         </div>
         <div class="dash-body">
           <div class="dash-kpis">
@@ -1548,6 +1581,30 @@
     <div class="carrier-tag">Humana</div>
     <div class="carrier-tag">Principal</div>
     <div class="carrier-tag">Sun Life</div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="eyebrow">Questions</div>
+  <h2 class="section-h">Frequently asked questions</h2>
+  <div class="faq-list">
+    <details><summary>What does ClaimFlow do?</summary><p>It reads the unsent claims in your clearinghouse queue, matches each patient, selects the X-rays, writes the narrative and submits the claim. You get a report after every run.</p></details>
+    <details><summary>Does ClaimFlow require new practice management software?</summary><p>No. ClaimFlow works with your existing practice management setup, with no data migration. It was built around Eaglesoft and Vyne workflows.</p></details>
+    <details><summary>Which insurance carriers does ClaimFlow work with?</summary><p>ClaimFlow works with Delta Dental, MetLife, Cigna, Aetna, Guardian, United Healthcare, Denti-Cal, Humana, Principal and Sun Life through your existing clearinghouse connection.</p></details>
+    <details><summary>How much time does ClaimFlow save?</summary><p>Manual claim prep takes about 45 minutes per biller per day at a single-provider office. ClaimFlow automates that work: the images, the narratives and the portal steps.</p></details>
+    <details><summary>What happens to claims that fail?</summary><p>ClaimFlow picks up claims marked Failed as well as Ready, retries failed image exports, and lists any claims that need review in the run report.</p></details>
+  </div>
+</section>
+
+<!-- GUIDES -->
+<section class="guides" id="guides">
+  <div class="eyebrow">Guides</div>
+  <h2 class="section-h">Get more dental claims right the first time</h2>
+  <div class="guide-grid">
+    <a class="guide-link" href="/eaglesoft-claims-automation/"><strong>Eaglesoft claim automation</strong><span>How ClaimFlow fits the Eaglesoft setup you already have.</span></a>
+    <a class="guide-link" href="/vyne-dental-claims-automation/"><strong>Vyne Dental claim automation</strong><span>Images, narratives and uploads for your Vyne queue.</span></a>
+    <a class="guide-link" href="/dental-claim-denials/"><strong>Claims denied for missing attachments</strong><span>What to do next, and a checklist to prevent it.</span></a>
   </div>
 </section>
 
@@ -1620,7 +1677,7 @@
 
 <!-- FOOTER -->
 <footer>
-  <a class="footer-logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <a class="footer-logo" href="/">
     <div class="logo-mark">
       <svg fill="none" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg">
         <path d="M3 9h12M9 3l6 6-6 6" stroke="#0a0a0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
